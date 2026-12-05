@@ -339,6 +339,7 @@
 - [Vue](https://coolify.io/docs/applications/framework-examples/javascript/vuejs): Deploy Vue.js applications on Coolify with server builds using Node/Express or static SPA builds with routing support.
 - [Nuxt](https://coolify.io/docs/applications/framework-examples/javascript/nuxt): Deploy Nuxt applications on Coolify with server builds, static generation, and Nitro support using Nixpacks build configurations.
 - [SvelteKit](https://coolify.io/docs/applications/framework-examples/javascript/svelte-kit): Deploy SvelteKit applications on Coolify with static builds using adapter-static or Node server builds with adapter-node.
+- [Cloudflare Workers (workerd)](https://coolify.io/docs/applications/framework-examples/javascript/workerd): Self-host Cloudflare Workers and Durable Objects on Coolify with the workerd Docker image, the Dockerfile build pack, and persistent storage.
 
 ## Applications / Framework Examples / Python
 
@@ -1715,7 +1716,7 @@
 
 ## Full text
 
-- [All pages](https://coolify.io/docs/llms-full.txt): 1336 pages, 3.5 MB. Too large for most agents; use the files below.
+- [All pages](https://coolify.io/docs/llms-full.txt): 1337 pages, 3.5 MB. Too large for most agents; use the files below.
 - [Overview (part 1 of 5)](https://coolify.io/docs/llms-full/overview-1.txt): Home to Start with Coolify Cloud (11 pages, 72 KB)
 - [Overview (part 2 of 5)](https://coolify.io/docs/llms-full/overview-2.txt): Start with Self-hosted, Support, Team, Cloud vs Self-Hosted, Videos, Contribute (9 pages, 69 KB)
 - [Overview (part 3 of 5)](https://coolify.io/docs/llms-full/overview-3.txt): Integrations (9 pages, 81 KB)
@@ -1734,7 +1735,7 @@
 - [Applications (part 1 of 6)](https://coolify.io/docs/llms-full/applications-1.txt): Applications, Choose a Deployment Method, Coming from Managed Platforms, How Applications Work, What is an application (5 pages, 23 KB)
 - [Applications (part 2 of 6)](https://coolify.io/docs/llms-full/applications-2.txt): Builds (11 pages, 90 KB)
 - [Applications (part 3 of 6)](https://coolify.io/docs/llms-full/applications-3.txt): Configuration (7 pages, 83 KB)
-- [Applications (part 4 of 6)](https://coolify.io/docs/llms-full/applications-4.txt): Deployments, Framework examples (18 pages, 78 KB)
+- [Applications (part 4 of 6)](https://coolify.io/docs/llms-full/applications-4.txt): Deployments, Framework examples (19 pages, 86 KB)
 - [Applications (part 5 of 6)](https://coolify.io/docs/llms-full/applications-5.txt): Operations (5 pages, 53 KB)
 - [Applications (part 6 of 6)](https://coolify.io/docs/llms-full/applications-6.txt): Source Code (16 pages, 79 KB)
 - [CLI](https://coolify.io/docs/llms-full/cli.txt): Authentication to What is the Coolify CLI? (10 pages, 28 KB)
@@ -1745,7 +1746,7 @@
 - [Core (part 2 of 6)](https://coolify.io/docs/llms-full/core-2.txt): Automation, Backup and Recovery (14 pages, 71 KB)
 - [Core (part 3 of 6)](https://coolify.io/docs/llms-full/core-3.txt): Instance Management (7 pages, 92 KB)
 - [Core (part 4 of 6)](https://coolify.io/docs/llms-full/core-4.txt): Notifications (9 pages, 74 KB)
-- [Core (part 5 of 6)](https://coolify.io/docs/llms-full/core-5.txt): Observability, Persistent storage (14 pages, 95 KB)
+- [Core (part 5 of 6)](https://coolify.io/docs/llms-full/core-5.txt): Observability, Persistent storage (14 pages, 96 KB)
 - [Core (part 6 of 6)](https://coolify.io/docs/llms-full/core-6.txt): S3 Storage, Team (15 pages, 80 KB)
 - [Core / Infrastructure](https://coolify.io/docs/llms-full/core/infrastructure.txt): Scaling (4 pages, 21 KB)
 - [Core / Infrastructure / Servers (part 1 of 2)](https://coolify.io/docs/llms-full/core/infrastructure/servers-1.txt): Add Server to Servers Overview (10 pages, 88 KB)
@@ -1755,7 +1756,7 @@
 - [Core / Networking / Proxy (part 2 of 2)](https://coolify.io/docs/llms-full/core/networking/proxy-2.txt): Traefik (13 pages, 68 KB)
 - [Core / Security (part 1 of 2)](https://coolify.io/docs/llms-full/core/security-1.txt): Image Scanning, Authentication (17 pages, 79 KB)
 - [Core / Security (part 2 of 2)](https://coolify.io/docs/llms-full/core/security-2.txt): Credentials (4 pages, 39 KB)
-- [Databases (part 1 of 2)](https://coolify.io/docs/llms-full/databases-1.txt): Databases to PostgreSQL (11 pages, 95 KB)
+- [Databases (part 1 of 2)](https://coolify.io/docs/llms-full/databases-1.txt): Databases to PostgreSQL (11 pages, 96 KB)
 - [Databases (part 2 of 2)](https://coolify.io/docs/llms-full/databases-2.txt): Redis to Operations (14 pages, 67 KB)
 - [Services (part 1 of 6)](https://coolify.io/docs/llms-full/services-1.txt): Services to ClassicPress (45 pages, 98 KB)
 - [Services (part 2 of 6)](https://coolify.io/docs/llms-full/services-2.txt): ClassroomIO to Heimdall (82 pages, 94 KB)

@@ -603,6 +603,7 @@
 - [Organizr](https://coolify.io/docs/services/organizr)
 - [Outline](https://coolify.io/docs/services/getoutline)
 - [Overseerr](https://coolify.io/docs/services/overseerr)
+- [Owlee](https://coolify.io/docs/services/owlee)
 - [Pairdrop](https://coolify.io/docs/services/pairdrop)
 - [Palworld](https://coolify.io/docs/services/palworld)
 - [Paperless](https://coolify.io/docs/services/paperless)
@@ -1551,7 +1552,7 @@
 - [Update Docker cleanup settings](https://coolify.io/docs/api/endpoints/servers/update-server-docker-cleanup): Update Docker cleanup settings for a server owned by the authenticated team. Turning on `delete_unused_volumes` needs a token with the `deploy` permission.
 - [Update image scanning settings](https://coolify.io/docs/api/endpoints/servers/update-server-image-scanning): Turn image vulnerability scanning of a server owned by the authenticated team on or off, or change the limits of the scanner (memory, CPUs, and the Syft and Grype time limits). Send at least one field. Turning it on gets the scanner on the server in the background. A new limit applies to the next scan.
 - [Update log drain settings](https://coolify.io/docs/api/endpoints/servers/update-server-log-drains): Update New Relic, Axiom, or custom log drain settings for a server owned by the authenticated team. Needs a token with the write and deploy permissions. Custom configs cannot use the lua, wasm, exec, exec_wasi, or file plugins, @INCLUDE, or plugins_file, and the parser file can only contain [PARSER] and [MULTILINE_PARSER] sections.
-- [Update server proxy](https://coolify.io/docs/api/endpoints/servers/update-server-proxy): Update proxy redirect settings, exact labels generation, the Traefik certificate resolver, and optionally the proxy type for a team-owned server. Changing proxy_type needs a token with the `write` and `deploy` permissions.
+- [Update server proxy](https://coolify.io/docs/api/endpoints/servers/update-server-proxy): Update proxy redirect settings, exact labels generation, the Traefik certificate resolver, and optionally the proxy type for a team-owned server. Changing proxy_type, redirect_enabled, redirect_url, proxy_error_page, or traefik_certificate_resolver needs a token with the `write` and `deploy` permissions.
 - [Update Sentinel settings](https://coolify.io/docs/api/endpoints/servers/update-server-sentinel): Update Sentinel settings for a server owned by the authenticated team. Changing token/metrics timing fields may restart Sentinel. Needs a token with the write and deploy permissions.
 - [Validate](https://coolify.io/docs/api/endpoints/servers/validate-server-by-uuid): Validate server by UUID. With install=true, needs a token with the write and deploy permissions.
 
@@ -1650,9 +1651,10 @@
 
 ## API Reference / Endpoints / Teams
 
+- [Current team members deprecated](https://coolify.io/docs/api/endpoints/teams/get-current-team-members-deprecated): Deprecated alias of GET /team/members. Get members of the team bound to the API token.
 - [Members](https://coolify.io/docs/api/endpoints/teams/get-members-by-team-id): Get members by TeamId.
 - [Get](https://coolify.io/docs/api/endpoints/teams/get-team-by-id): Get team by TeamId.
-- [Authenticated Team Members](https://coolify.io/docs/api/endpoints/teams/get-token-team-members): Get members of the team bound to the API token.
+- [Token team members](https://coolify.io/docs/api/endpoints/teams/get-token-team-members): Get members of the team bound to the API token.
 - [Authenticated Team](https://coolify.io/docs/api/endpoints/teams/get-token-team): Get the team bound to the API token.
 - [List](https://coolify.io/docs/api/endpoints/teams/list-teams): Get all teams.
 - [Update authenticated team](https://coolify.io/docs/api/endpoints/teams/update-token-team): Update settings for the team bound to the API token.
@@ -1716,7 +1718,7 @@
 
 ## Full text
 
-- [All pages](https://coolify.io/docs/llms-full.txt): 1337 pages, 3.5 MB. Too large for most agents; use the files below.
+- [All pages](https://coolify.io/docs/llms-full.txt): 1339 pages, 3.5 MB. Too large for most agents; use the files below.
 - [Overview (part 1 of 5)](https://coolify.io/docs/llms-full/overview-1.txt): Home to Start with Coolify Cloud (11 pages, 72 KB)
 - [Overview (part 2 of 5)](https://coolify.io/docs/llms-full/overview-2.txt): Start with Self-hosted, Support, Team, Cloud vs Self-Hosted, Videos, Contribute (9 pages, 69 KB)
 - [Overview (part 3 of 5)](https://coolify.io/docs/llms-full/overview-3.txt): Integrations (9 pages, 81 KB)
@@ -1724,10 +1726,10 @@
 - [Overview (part 5 of 5)](https://coolify.io/docs/llms-full/overview-5.txt): MCP (24 pages, 64 KB)
 - [API Reference](https://coolify.io/docs/llms-full/api.txt): Authorization to Rate Limits (7 pages, 59 KB)
 - [API Reference / Endpoints (part 1 of 5)](https://coolify.io/docs/llms-full/api/endpoints-1.txt): Audit events to Integration tokens (67 pages, 97 KB)
-- [API Reference / Endpoints (part 2 of 5)](https://coolify.io/docs/llms-full/api/endpoints-2.txt): Notifications to Secret managers (53 pages, 76 KB)
+- [API Reference / Endpoints (part 2 of 5)](https://coolify.io/docs/llms-full/api/endpoints-2.txt): Notifications to Secret managers (53 pages, 77 KB)
 - [API Reference / Endpoints (part 3 of 5)](https://coolify.io/docs/llms-full/api/endpoints-3.txt): Servers, Service applications (44 pages, 88 KB)
 - [API Reference / Endpoints (part 4 of 5)](https://coolify.io/docs/llms-full/api/endpoints-4.txt): Service databases, Services, Settings, Shared environment variables, System, Tags (64 pages, 95 KB)
-- [API Reference / Endpoints (part 5 of 5)](https://coolify.io/docs/llms-full/api/endpoints-5.txt): Teams, Vulnerabilities, Vultr (15 pages, 31 KB)
+- [API Reference / Endpoints (part 5 of 5)](https://coolify.io/docs/llms-full/api/endpoints-5.txt): Teams, Vulnerabilities, Vultr (16 pages, 33 KB)
 - [API Reference / Endpoints / Applications (part 1 of 2)](https://coolify.io/docs/llms-full/api/endpoints/applications-1.txt): Add Destination to Delete Tag (18 pages, 96 KB)
 - [API Reference / Endpoints / Applications (part 2 of 2)](https://coolify.io/docs/llms-full/api/endpoints/applications-2.txt): Get to Update Storage (25 pages, 73 KB)
 - [API Reference / Endpoints / Databases (part 1 of 2)](https://coolify.io/docs/llms-full/api/endpoints/databases-1.txt): Clone to Database (40 pages, 98 KB)
@@ -1761,8 +1763,8 @@
 - [Services (part 1 of 6)](https://coolify.io/docs/llms-full/services-1.txt): Services to ClassicPress (45 pages, 98 KB)
 - [Services (part 2 of 6)](https://coolify.io/docs/llms-full/services-2.txt): ClassroomIO to Heimdall (82 pages, 94 KB)
 - [Services (part 3 of 6)](https://coolify.io/docs/llms-full/services-3.txt): Hermes Agent to Monica (72 pages, 100 KB)
-- [Services (part 4 of 6)](https://coolify.io/docs/llms-full/services-4.txt): Moodle to Rocket.Chat (81 pages, 100 KB)
-- [Services (part 5 of 6)](https://coolify.io/docs/llms-full/services-5.txt): RustFS to Zipline (75 pages, 94 KB)
+- [Services (part 4 of 6)](https://coolify.io/docs/llms-full/services-4.txt): Moodle to Redmine (80 pages, 97 KB)
+- [Services (part 5 of 6)](https://coolify.io/docs/llms-full/services-5.txt): Rivet Engine to Zipline (77 pages, 100 KB)
 - [Services (part 6 of 6)](https://coolify.io/docs/llms-full/services-6.txt): Configuration, Operations (12 pages, 83 KB)
 - [Troubleshoot (part 1 of 2)](https://coolify.io/docs/llms-full/troubleshoot-1.txt): Troubleshooting Overview, Applications, Dashboard, DNS & Domains, Docker, Installation (16 pages, 88 KB)
 - [Troubleshoot (part 2 of 2)](https://coolify.io/docs/llms-full/troubleshoot-2.txt): Server (5 pages, 14 KB)

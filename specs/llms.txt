@@ -1270,6 +1270,7 @@
 - [Get Preview Deployment](https://coolify.io/docs/api/endpoints/applications/get-preview-deployment-by-pull-request-id): Get a preview deployment by pull request ID.
 - [List Destinations](https://coolify.io/docs/api/endpoints/applications/list-application-destinations): List primary and additional destinations for a standalone application.
 - [List Rollback Images](https://coolify.io/docs/api/endpoints/applications/list-application-rollback-images): List available Docker images for rolling back an application: images on the server (`local`) and, when a Docker registry image name is set, images of recent successful deployments in the registry (`registry`). Returns an empty list when the server is unavailable or remote inspection is not possible.
+- [List application storage backup executions](https://coolify.io/docs/api/endpoints/applications/list-application-storage-backup-executions): List the runs of the backup schedule of a application storage, newest first. message is returned only for tokens with the read:sensitive or root permission.
 - [List](https://coolify.io/docs/api/endpoints/applications/list-applications): List all applications.
 - [List Envs](https://coolify.io/docs/api/endpoints/applications/list-envs-by-application-uuid): List all envs by application UUID.
 - [List Preview Deployments](https://coolify.io/docs/api/endpoints/applications/list-preview-deployments-by-application-uuid): List the preview deployments of an application, newest pull request first.
@@ -1340,6 +1341,7 @@
 - [Get database import status](https://coolify.io/docs/api/endpoints/databases/get-database-import)
 - [Get database logs.](https://coolify.io/docs/api/endpoints/databases/get-database-logs-by-uuid): Get database logs by UUID. Requires the `read:sensitive` or `root` token ability.
 - [List backup executions](https://coolify.io/docs/api/endpoints/databases/list-backup-executions): Get all executions for a specific backup configuration. The execution `message` is only returned (redacted) to tokens with the `read:sensitive` or `root` ability; otherwise it is `null`.
+- [List database storage backup executions](https://coolify.io/docs/api/endpoints/databases/list-database-storage-backup-executions): List the runs of the backup schedule of a database storage, newest first. message is returned only for tokens with the read:sensitive or root permission.
 - [List](https://coolify.io/docs/api/endpoints/databases/list-databases): List all databases.
 - [List Envs](https://coolify.io/docs/api/endpoints/databases/list-envs-by-database-uuid): List all envs by database UUID.
 - [List Storages](https://coolify.io/docs/api/endpoints/databases/list-storages-by-database-uuid): List all persistent storages and file storages by database UUID.
@@ -1595,6 +1597,7 @@
 - [Get](https://coolify.io/docs/api/endpoints/services/get-service-by-uuid): Get service by UUID.
 - [Get service logs.](https://coolify.io/docs/api/endpoints/services/get-service-logs-by-uuid): Get logs for a specific service sub-resource by service UUID. The `sub_service_name` query parameter must match the `name` field of one of the service applications or databases returned by `GET /services/{uuid}`. Requires the `read:sensitive` or `root` token ability.
 - [List Envs](https://coolify.io/docs/api/endpoints/services/list-envs-by-service-uuid): List all envs by service UUID.
+- [List service storage backup executions](https://coolify.io/docs/api/endpoints/services/list-service-storage-backup-executions): List the runs of the backup schedule of a service storage, newest first. message is returned only for tokens with the read:sensitive or root permission.
 - [List](https://coolify.io/docs/api/endpoints/services/list-services): List all services.
 - [List Storages](https://coolify.io/docs/api/endpoints/services/list-storages-by-service-uuid): List all persistent storages and file storages by service UUID.
 - [List Tags](https://coolify.io/docs/api/endpoints/services/list-tags-by-service-uuid): List tags for a service by UUID.
@@ -1718,7 +1721,7 @@
 
 ## Full text
 
-- [All pages](https://coolify.io/docs/llms-full.txt): 1339 pages, 3.5 MB. Too large for most agents; use the files below.
+- [All pages](https://coolify.io/docs/llms-full.txt): 1342 pages, 3.6 MB. Too large for most agents; use the files below.
 - [Overview (part 1 of 5)](https://coolify.io/docs/llms-full/overview-1.txt): Home to Start with Coolify Cloud (11 pages, 72 KB)
 - [Overview (part 2 of 5)](https://coolify.io/docs/llms-full/overview-2.txt): Start with Self-hosted, Support, Team, Cloud vs Self-Hosted, Videos, Contribute (9 pages, 69 KB)
 - [Overview (part 3 of 5)](https://coolify.io/docs/llms-full/overview-3.txt): Integrations (9 pages, 81 KB)
@@ -1728,12 +1731,12 @@
 - [API Reference / Endpoints (part 1 of 5)](https://coolify.io/docs/llms-full/api/endpoints-1.txt): Audit events to Integration tokens (67 pages, 97 KB)
 - [API Reference / Endpoints (part 2 of 5)](https://coolify.io/docs/llms-full/api/endpoints-2.txt): Notifications to Secret managers (53 pages, 77 KB)
 - [API Reference / Endpoints (part 3 of 5)](https://coolify.io/docs/llms-full/api/endpoints-3.txt): Servers, Service applications (44 pages, 88 KB)
-- [API Reference / Endpoints (part 4 of 5)](https://coolify.io/docs/llms-full/api/endpoints-4.txt): Service databases, Services, Settings, Shared environment variables, System, Tags (64 pages, 95 KB)
+- [API Reference / Endpoints (part 4 of 5)](https://coolify.io/docs/llms-full/api/endpoints-4.txt): Service databases, Services, Settings, Shared environment variables, System, Tags (65 pages, 99 KB)
 - [API Reference / Endpoints (part 5 of 5)](https://coolify.io/docs/llms-full/api/endpoints-5.txt): Teams, Vulnerabilities, Vultr (16 pages, 33 KB)
 - [API Reference / Endpoints / Applications (part 1 of 2)](https://coolify.io/docs/llms-full/api/endpoints/applications-1.txt): Add Destination to Delete Tag (18 pages, 96 KB)
-- [API Reference / Endpoints / Applications (part 2 of 2)](https://coolify.io/docs/llms-full/api/endpoints/applications-2.txt): Get to Update Storage (25 pages, 73 KB)
-- [API Reference / Endpoints / Databases (part 1 of 2)](https://coolify.io/docs/llms-full/api/endpoints/databases-1.txt): Clone to Database (40 pages, 98 KB)
-- [API Reference / Endpoints / Databases (part 2 of 2)](https://coolify.io/docs/llms-full/api/endpoints/databases-2.txt): Update Env, Update Envs (Bulk), Update Storage, Upload database import (4 pages, 9 KB)
+- [API Reference / Endpoints / Applications (part 2 of 2)](https://coolify.io/docs/llms-full/api/endpoints/applications-2.txt): Get to Update Storage (26 pages, 76 KB)
+- [API Reference / Endpoints / Databases (part 1 of 2)](https://coolify.io/docs/llms-full/api/endpoints/databases-1.txt): Clone to Database backup (40 pages, 96 KB)
+- [API Reference / Endpoints / Databases (part 2 of 2)](https://coolify.io/docs/llms-full/api/endpoints/databases-2.txt): Database, Update Env, Update Envs (Bulk), Update Storage, Upload database import (5 pages, 15 KB)
 - [Applications (part 1 of 6)](https://coolify.io/docs/llms-full/applications-1.txt): Applications, Choose a Deployment Method, Coming from Managed Platforms, How Applications Work, What is an application (5 pages, 23 KB)
 - [Applications (part 2 of 6)](https://coolify.io/docs/llms-full/applications-2.txt): Builds (11 pages, 90 KB)
 - [Applications (part 3 of 6)](https://coolify.io/docs/llms-full/applications-3.txt): Configuration (7 pages, 83 KB)
@@ -1746,7 +1749,7 @@
 - [CLI / Command Reference / Commands (part 3 of 3)](https://coolify.io/docs/llms-full/cli/command-reference/commands-3.txt): Server, Service, Settings, Shared Env, Tag, Teams (132 pages, 89 KB)
 - [Core (part 1 of 6)](https://coolify.io/docs/llms-full/core-1.txt): Build and Deployment Model to What is Coolify (9 pages, 75 KB)
 - [Core (part 2 of 6)](https://coolify.io/docs/llms-full/core-2.txt): Automation, Backup and Recovery (14 pages, 71 KB)
-- [Core (part 3 of 6)](https://coolify.io/docs/llms-full/core-3.txt): Instance Management (7 pages, 92 KB)
+- [Core (part 3 of 6)](https://coolify.io/docs/llms-full/core-3.txt): Instance Management (7 pages, 94 KB)
 - [Core (part 4 of 6)](https://coolify.io/docs/llms-full/core-4.txt): Notifications (9 pages, 74 KB)
 - [Core (part 5 of 6)](https://coolify.io/docs/llms-full/core-5.txt): Observability, Persistent storage (14 pages, 96 KB)
 - [Core (part 6 of 6)](https://coolify.io/docs/llms-full/core-6.txt): S3 Storage, Team (15 pages, 80 KB)
